@@ -101,28 +101,50 @@ DIN8p同様に、このピンでまず水平をとってください2つ目以�
 コネクタはDIN8側は切り欠きのある方を上に、DE15側は台形の長編を上にしてピンを合わせます。  
 連結ピンヘッダのはんだ側の長さが6mmある場合、うまく浮かせた状態で両サイド1つづつのピンをはんだ付けして、水平をとります。  
 水平が取れたら残りのピンをはんだ付けします。  
-通電確認をして問題がないようでしたら完成です。  
+マルチメーターで通電確認を済ませ、可能であれば実機でテストしてください。
+問題がなければ完成です。
 
 ### 90°アングルプロファイル、ロングプロファイルの場合：　DE15 基板に連結ピンヘッダをはんだ付けする。
 
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making030.JPG" alt="making030" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making031.JPG" alt="making031" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making032.JPG" alt="making032" width="320" height="224"/>  
-
+  
+ショートプロファイルを選択しなかった場合、次はDE15基板にピンヘッダをはんだ付けします。  
+連結ピンヘッダのはんだ付け側は3mmのものがくるように、DIN側基板同様にマスキングテープでアングル基板にピンを立てて固定してください。  
+片側1ピンづつはんだ付けをして、水平をとります。  
+水平の修正が終わったら全ピンはんだづけして次の工程に移ります。  
+  
 ### 90°アングルプロファイルの場合：　DIN8基板、アングル基板、DE15基板の順に挟み、結合する。
 
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making033.JPG" alt="making033" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making034.JPG" alt="making034" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making035.JPG" alt="making035" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making036.JPG" alt="making036" width="320" height="224"/>  
-
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making035.JPG" alt="making035" width="320" height="224"/>  
+  
+90°アングルプロファイルは、コネクタの角度が90°ひねった状態になります。  
+アングル基板の台形型シルク印刷で示されたコネクタ同士が配線で結合されたペアになるので、DIN8側の切り欠きとDE15側の台形の長辺にあるピンが結合されるようにアングル基板を挟んでピンを指します。基板を裏表入れ換えれば左右どちらにひねるかを選択できます。好みで選んでください。  
+向きが決まったらDE15コネクタに向かって横にマスキングテープで全体を囲うように押さえます。  
+これも対角1ピンづつはんだ付けして、水平をとってから全ピンをはんだ付けします。  
+次にマスキングテープをいったん外して、DE15コネクタに向かって縦にマスキングテープで囲うように押さえて残りのピンをはんだ付けしていきます。やはり1ピンづつ対角に付けて水平をとってから全ピンはんだ付けします。  
+マルチメーターで通電確認を済ませ、可能であれば実機でテストしてください。  
+問題がなければ完成です。  
+  
 ### ロングプロファイルの場合：　アングル基板２枚を結合する。
-
+裏表を同じ向きかつ同じ方向でアングル基板を2枚組み合わせると、信号が入口と出口で同じ場所に出るため、全長を伸ばすために使用することができます。  
+2枚を裏表と方向をあわせて連結ピンヘッダで挟み、マスキングテープで止めます。  
+これも対角に１つづつはんだ付けして水平をとってから全ピンをはんだ付けします。  
+  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making037.JPG" alt="making037" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making038.JPG" alt="making038" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making039.JPG" alt="making039" width="320" height="224"/>  
 
 ### ロングプロファイルの場合：　DIN8基板、アングル基板、DE15基板の順に挟み、結合する。
+
+最後に全体を組み合わせます。DIN側の切り欠きとDE15側の台形の長辺を合わせてマスキングテープで止めます。内側のピンが干渉する場合でも、それらは同じ信号が来ているので問題ありません。気になるようでしたらはんだ付け後どちらか片側を内側にまげてください。
+これも対角に1ピンづつはんだ付けして、水平をとってから全ピンはんだづけします。
+マルチメーターで通電確認を済ませ、可能であれば実機でテストしてください。  
+問題がなければ完成です。  
 
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making040.JPG" alt="making040" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making041.JPG" alt="making041" width="320" height="224"/>  
