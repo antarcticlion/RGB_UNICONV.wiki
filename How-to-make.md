@@ -11,6 +11,8 @@
 * フラックス  
 * はんだ吸い取り線  
 * 幅8mmのマスキングテープ  
+* 通電確認用のマルチメーター（テスター）
+
 ---  
 ここでは組み立ての手順や、作業時に気に留めておくべき点を説明します。
 PC8001タイプの8色デジタルRGB DIN8コネクタをDSUB 15p 3列(DE15) VGA配列コネクタに変換するコンフィギュレーションを例に、ショートプロファイル、90度アングルプロファイル、ロングプロファイルの3種、DIN8側コネクタをシェル付きシェル無しの2種、DE15側をピンタイプ、ソルダーカップタイプの2種、いずれにも先頭から順に読むことでたどれるようになっています。なお説明途中にある写真に赤い線で修正されている箇所は基板製造時にマニュファクチャーが入れたロットナンバーを隠しています。
@@ -19,6 +21,9 @@ PC8001タイプの8色デジタルRGB DIN8コネクタをDSUB 15p 3列(DE15) VGA
   
 ---  
 ### DIN 8pコネクタをはんだ付けする。  
+  
+0603チップ抵抗を使用する場合は、コネクタをはんだ付けする前にそれらを付けてください。後でつけようとすると大変です。  
+  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making001.JPG" alt="making001" width="320" height="224"/><img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making004.JPG" alt="making004" width="320" height="224"/>  
 コネクタは円形のシルク印刷のある方に差し込みます。  
 使用できるDIN8コネクタはケーブル用のコネクタをばらして取り出したシェル無しのもの(ピンは板金をパイプ状に成型したもの)と、シェル付きのPCB用の２タイプで、後者はピンのタイプがソリッドのものと板金を丸めてパイプ状に成型したものの２種類、計３種類存在が確認されています。（まだほかにこの基板に使えるものがあるかもしれません）  
@@ -61,12 +66,11 @@ DIN8p同様に、このピンでまず水平をとってください2つ目以�
 水平が取れたら残りのピンをはんだ付けしていきます。ソルダーカップタイプの中列は特にはんだ付けしづらいのでがんばってください。
 全ピンはんだづけがおわり、ブリッジが修正しきれていることを確認したら、次の工程に移ります。  
 
-### プロファイルを選択する。
-  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making016.JPG" alt="making016" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making017.JPG" alt="making017" width="320" height="224"/>  
+### DIN8側基板に連結ピンヘッダをはんだ付けする。
 
-### 全プロファイル共通：　DIN8側基板に連結ピンヘッダをはんだ付けする。
+次は連結ピンヘッダをDIN8側基板にはんだ付けします。連結ピンヘッダははんだ付け側が3㎜長になるように選択してください。両側3mmが理想ですが、3mm/6mmでもなんとかなります。  
+まずアングル基板や予備の基板を使ってピンヘッダを保持してください。ない場合は小さく切った発泡スチロール片が便利です。  
+マスキングテープで固定し、それぞれのサイドを1ピンだけ対角にはんだ付けします。その状態で連結ピンヘッダの水平をとってください。理由は前工程と同じで、この状態が修正しやすいからです。修正が終わったら全ピンはんだ付けし、最後にマスキングテープと固定具を外します。  
 
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making018.JPG" alt="making018" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making019.JPG" alt="making019" width="320" height="224"/>  
@@ -75,13 +79,29 @@ DIN8p同様に、このピンでまず水平をとってください2つ目以�
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making027.JPG" alt="making027" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making029.JPG" alt="making029" width="320" height="224"/>  
 
-### ショートプロファイルの場合：　DIN8 DE15 両基板を結合する。
+### プロファイルを選択する。
+  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making016.JPG" alt="making016" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making017.JPG" alt="making017" width="320" height="224"/>  
 
+写真は連結ピンヘッダのはんだ付け前の状態ですが気にしないでください。  
+工程が3種類のプロファイルに分かれるのはこれからです。  
+これらの種類があるのは、全長があまり短いと隣のコネクタと干渉を起こし問題になりますので、使用する実際のコネクタにあわせて選択するのが理想ですが、よくわからない場合はロングプロファイルで全長50mmくらいのコネクタ基板間を確保できれば干渉問題はほぼ避けられるはずです。  
+プロファイルはアングル基板を使う枚数によって分かれます。０枚がショートプロファイル、１枚が90°アングルプロファイル、2枚がロングプロファイルです。理論上はいくらでもアングル基板を挟み込むことができますが、ここでは無難な構成だけ紹介します。  
+  
+### ショートプロファイルの場合：　DIN8 DE15 両基板を結合する。
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making021.JPG" alt="making021" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making023.JPG" alt="making023" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making022.JPG" alt="making022" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making024.JPG" alt="making024" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making025.JPG" alt="making025" width="320" height="224"/>  
+
+最もシンプルで全長の短い構成がショートプロファイルです。  
+干渉問題も発生しやすいので事前に十分検討してから作成してください。  
+コネクタはDIN8側は切り欠きのある方を上に、DE15側は台形の長編を上にしてピンを合わせます。  
+連結ピンヘッダのはんだ側の長さが6mmある場合、うまく浮かせた状態で両サイド1つづつのピンをはんだ付けして、水平をとります。  
+水平が取れたら残りのピンをはんだ付けします。  
+通電確認をして問題がないようでしたら完成です。  
 
 ### 90°アングルプロファイル、ロングプロファイルの場合：　DE15 基板に連結ピンヘッダをはんだ付けする。
 
