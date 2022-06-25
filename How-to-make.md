@@ -1,7 +1,7 @@
 # 組み立て説明  
-
-**注：現在書きかけです。書き終わりましたらreadme.mdに反映し正式にアナウンスします。  **
-
+  
+**注：現在書きかけです。書き終わりましたらreadme.mdに反映し正式にアナウンスします。  **  
+  
 ---  
 
 ## 製作時に用意することを推奨する道具  
@@ -14,46 +14,104 @@
 ---  
 ここでは組み立ての手順や、作業時に気に留めておくべき点を説明します。
 PC8001タイプの8色デジタルRGB DIN8コネクタをDSUB 15p 3列(DE15) VGA配列コネクタに変換するコンフィギュレーションを例に、ショートプロファイル、90度アングルプロファイル、ロングプロファイルの3種、DIN8側コネクタをシェル付きシェル無しの2種、DE15側をピンタイプ、ソルダーカップタイプの2種、いずれにも先頭から順に読むことでたどれるようになっています。なお説明途中にある写真に赤い線で修正されている箇所は基板製造時にマニュファクチャーが入れたロットナンバーを隠しています。
-
-**注：現在書きかけです。書き終わりましたらreadme.mdに反映し正式にアナウンスします。  **
+  
+**注：現在書きかけです。書き終わりましたらreadme.mdに反映し正式にアナウンスします。  **  
+  
 ---  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making001.JPG" alt="making001" width="320" height="224"/>  
+### その１　DIN 8pコネクタをはんだ付けする。  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making001.JPG" alt="making001" width="320" height="224"/><img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making004.JPG" alt="making004" width="320" height="224"/>  
+コネクタは円形のシルク印刷のある方に差し込みます。  
+使用できるDIN8コネクタはケーブル用のコネクタをばらして取り出したシェル無しのもの(ピンは板金をパイプ状に成型したもの)と、シェル付きのPCB用の２タイプで、後者はピンのタイプがソリッドのものと板金を丸めてパイプ状に成型したものの２種類、計３種類存在が確認されています。（まだほかにこの基板に使えるものがあるかもしれません）  
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making003.JPG" alt="making003" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making004.JPG" alt="making004" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making005.JPG" alt="making005" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making006.JPG" alt="making006" width="320" height="224"/>  
+  
+コネクタを基板に差し込んだら各ピンをはんだ付けしていきます。1つ目は軽くはんだを乗せて少し固定された状態にして、基板の水平を大まかに取り直しながら1つ目のピンのはんだを仕上げます。この段階で水平をある程度とらないと歪みがとり切れなくなるので、大まかでかまいませんので調整してください。少しだけの歪みなら問題ありません。  
+  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making005.JPG" alt="making005" width="320" height="224"/><img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making006.JPG" alt="making006" width="320" height="224"/>  
+
+はんだがブリッジしたらはんだ吸い取り線で吸い取ってください。あまり長時間はんだごてを当てるとピンがゆがむので、そうなったらあとの工程で補正します。  
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making007.JPG" alt="making007" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making008.JPG" alt="making008" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making009.JPG" alt="making009" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making010.JPG" alt="making010" width="320" height="224"/>  
+
+コネクタがきれいにはんだ付けされた状態になり、ブリッジがすべて修正された状態を確認したらレベル調整用の150Ω抵抗を3本はんだ付けします。  
+向きはどちらでも構いません。リード型以外に0603チップ抵抗も使用できます。  
+  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making012.JPG" alt="making012" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making014.JPG" alt="making014" width="320" height="224"/>  
+  
+作例では本体長4mmくらいのスルーホール用の金属皮膜抵抗を内側に向けて使用しています。カーボン抵抗など誤差が大きいものを使う場合は、抵抗値にばらつきがありすぎると色のバランスが崩れますので、ある程度抵抗値の近いものを選別して使ってください。またリード型抵抗を内側に向けて付ける場合は全長7mmくらいのサイズのものを使用することも可能です。その場合は基板どうしの結合に十分なクリアランスを確保できるだけの間隔がある連結ピンヘッダを使用してください。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making015.JPG" alt="making015" width="320" height="224"/>  
+  
+ピンに歪みのある場合はこの段階で修正します。力を入れてピンをまっすぐにしてください。できればフィメールコネクタにさせるかどうか実際に試してください。  
+
+### その２　DE15コネクタをはんだ付けする。  
+  
+次にDE15コネクタをはんだ付けします。  
+基板に2本の線が入っている方にコネクタを差し込みます。穴が大きいソルダーカップタイプと穴が小さいソリッドピンタイプがあり、どちらの場合もの場合ピンがゆがんでいる可能性がありますのでコネクタの方を補正しつつ破損しないように差し込んでください。ソルダーカップタイプは中列がきつい場合があります。  
+  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making008.JPG" alt="making008" width="320" height="224"/>  
+  
+差し込んだら中列の外側に出てるピンを軽くはんだ付けします。  
+DIN8p同様に、このピンでまず水平をとってください2つ目以降を付けてしまってからでは修正が困難になります。  
+  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making009.JPG" alt="making009" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making010.JPG" alt="making010" width="320" height="224"/>  
+  
+水平が取れたら残りのピンをはんだ付けしていきます。ソルダーカップタイプの中列は特にはんだ付けしづらいのでがんばってください。
+全ピンはんだづけがおわり、ブリッジが修正しきれていることを確認したら、次の工程に移ります。  
+
+### その３　プロファイルを選択する。
+  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making016.JPG" alt="making016" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making017.JPG" alt="making017" width="320" height="224"/>  
+
+### その４　全プロファイル共通：　DIN8側基板に連結ピンヘッダをはんだ付けする。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making018.JPG" alt="making018" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making019.JPG" alt="making019" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making020.JPG" alt="making020" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making021.JPG" alt="making021" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making022.JPG" alt="making022" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making023.JPG" alt="making023" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making024.JPG" alt="making024" width="320" height="224"/>  
-<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making025.JPG" alt="making025" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making026.JPG" alt="making026" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making027.JPG" alt="making027" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making029.JPG" alt="making029" width="320" height="224"/>  
+
+### その５　ショートプロファイルの場合：　DIN8 DE15 両基板を結合する。
+
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making021.JPG" alt="making021" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making023.JPG" alt="making023" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making022.JPG" alt="making022" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making024.JPG" alt="making024" width="320" height="224"/>  
+<img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making025.JPG" alt="making025" width="320" height="224"/>  
+
+### その６　90°アングルプロファイル、ロングプロファイルの場合：　DE15 基板に連結ピンヘッダをはんだ付けする。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making030.JPG" alt="making030" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making031.JPG" alt="making031" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making032.JPG" alt="making032" width="320" height="224"/>  
+
+### その７　90°アングルプロファイルの場合：　DIN8基板、アングル基板、DE15基板の順に挟み、結合する。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making033.JPG" alt="making033" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making034.JPG" alt="making034" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making035.JPG" alt="making035" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making036.JPG" alt="making036" width="320" height="224"/>  
+
+### その８　ロングプロファイルの場合：　アングル基板２枚を結合する。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making037.JPG" alt="making037" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making038.JPG" alt="making038" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making039.JPG" alt="making039" width="320" height="224"/>  
+
+### その９　ロングプロファイルの場合：　DIN8基板、アングル基板、DE15基板の順に挟み、結合する。
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making040.JPG" alt="making040" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making041.JPG" alt="making041" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making042.JPG" alt="making042" width="320" height="224"/>  
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making043.JPG" alt="making043" width="320" height="224"/>  
+
+### その９　完成
+
 <img src="https://github.com/antarcticlion/RGB_UNICONV/raw/main/images/making044.JPG" alt="making044" width="320" height="224"/>  
+  
+**注：現在書きかけです。書き終わりましたらreadme.mdに反映し正式にアナウンスします。  **  
+  
